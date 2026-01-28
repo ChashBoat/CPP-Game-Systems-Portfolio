@@ -1,0 +1,26 @@
+# Git config
+# Build directories
+build/ 
+bin/ 
+out/ 
+
+## IDE files for different OS systems
+# Visual Studio Code
+.vscode/ 
+# JetBrains 
+.idea/
+
+# Windows
+*.sln
+*.vcxproj
+*.user
+
+# Mac
+.DS_Store  
+
+## Compiled Objects
+# Mac/Linux
+*.o
+# Windows
+*.obj
+*.exe
